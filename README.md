@@ -1,31 +1,45 @@
-# Readme Template 📜
+ Olá, eu sou Odair Silva  
 
-Bem-vindo(a) ao **Readme Template**! Aqui você encontrará uma variedade de modelos de readme para usar em seus repositórios e perfil no GitHub. Explore nossa coleção de templates e encontre aquele que melhor se adequa ao seu projeto. Comece agora mesmo e deixe o seu readme brilhar!
+🎓 Estudante de **Análise e Desenvolvimento de Sistemas**  
+💻 Apaixonado por **tecnologia, programação e análise de dados**  
+📈 Em constante aprendizado de **Python, SQL, C, C++ e Power BI**  
+🌱 Interesse em **Inteligência Artificial e Desenvolvimento de Software**  
 
-## Templates de perfil ☕️
+---
 
-Diga adeus aos perfis sem graça. Com nossos **[templates de perfil](https://github.com/iuricode/readme-template/tree/main/perfil)**, você terá um readme de perfil incrível. Com cores vibrantes, imagens surpreendentes e outros elementos visuais cativantes.
+## 🚀 Tecnologias e Ferramentas  
+✅ **Linguagens:** Python, SQL, C, C++  
+✅ **Banco de Dados:** MySQL, SQL Server  
+✅ **Ferramentas:** Power BI, Git, GitHub  
+✅ **IDE’s:** VS Code, Dev-C++  
 
-## Templates de repositório 🎉
+---
 
-Documente seus projetos com nossos exemplos de **[templates de repositório](https://github.com/iuricode/readme-template/tree/main/repositorio)** incríveis. Esses templates abrangem diversas seções essenciais, incluindo descrição, instalação, uso, contribuição e licença.
+## 📂 Projetos em Destaque  
+🔹 [Sistema Bancário em C](#) – Programa em C simulando operações bancárias  
+🔹 [Dashboard de Vendas](#) – Análise de vendas utilizando Power BI  
+🔹 [Consultas SQL](#) – Scripts SQL para relatórios e análises de dados  
 
-## Status e badges shields 🦄
+---
 
-Aperfeiçoe o seu perfil e os seus repositórios adicionando **[cards de status](https://github.com/iuricode/readme-template/tree/main/cards-status/readme.md)** e **[badges shields](https://github.com/iuricode/readme-template/tree/main/badges-shields/readme.md)** ao seu readme. Esses cards proporcionam uma visão aprimorada e detalhada das informações relevantes, tornando o seu perfil e os seus projetos ainda mais impressionantes.
+## 📊 Estatísticas do GitHub  
+![Odair GitHub stats](https://github-readme-stats.vercel.app/api?username=odair304&show_icons=true&theme=radical)  
 
-## Formatações avançadas 🔥
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=odair304&layout=compact&theme=radical)  
 
-Melhore seus readmes adicionando interações com as **[formatações avançadas.](https://github.com/iuricode/readme-template/tree/main/avancado/readme.md)**
+---
 
-## Contribuição ✨
+## 📫 Onde me encontrar  
+- 🔗 [LinkedIn](https://www.linkedin.com/in/odair-silva-de-souza-569011170)  
+- 📧 **odair304@gmail.com**  
 
-Ajude a comunidade tornando este projeto ainda mais incrível. Leia como contribuir clicando **[aqui](https://github.com/iuricode/readme-template/blob/main/CONTRIBUTING.md)** e a **[licença](https://github.com/iuricode/readme-template/blob/main/LICENSE.md)**. Estou convencido de que juntos alcançaremos coisas incríveis!
+<div style="display: inline_block"><br>
+  <img align="center" alt="Rafa-Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
+  <img align="center" alt="Rafa-Ts" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-plain.svg">
+  <img align="center" alt="Rafa-React" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg">
+  <img align="center" alt="Rafa-HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
+  <img align="center" alt="Rafa-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
+  <img align="center" alt="Rafa-Python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
+  <img align="center" alt="Rafa-Csharp" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg">
+</div>
 
-## Disponível para freelas - #OpenToWork 🚀
-
-Atualmente estou aberto para oportunidades como Desenvolvedor Frontend e UI/UX Designer. Se você precisa de alguém para transformar ideias em interfaces bonitas, responsivas e funcionais, podemos trabalhar juntos!
-
-📬 Entre em contato:
-📧 iuricold99@gmail.com
-💼 [Linkedin](https://www.linkedin.com/in/iuricode/)
