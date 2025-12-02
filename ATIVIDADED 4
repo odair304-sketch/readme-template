@@ -1,0 +1,98 @@
+/projeto-sql-loja/
+│
+├── README.md
+│
+├── 01_create_tables.sql
+├── 02_insert_data.sql
+├── 03_select_queries.sql
+├── 04_update_delete.sql
+│
+└── /diagramas/
+       └── modelo_logico.pdf
+
+
+
+# Projeto SQL – Criação e Manipulação de Dados (Mini-mundo Loja de Pedidos)
+
+Este repositório contém todos os scripts SQL desenvolvidos a partir do modelo lógico do banco de dados, incluindo criação de tabelas, povoamento, consultas e manipulação de dados (UPDATE e DELETE).  
+Projeto preparado para MySQL Workbench ou PostgreSQL (basta adaptar pequenos detalhes de sintaxe).
+
+---
+
+## 📌 Objetivos do Projeto
+
+- Criar estrutura de banco de dados a partir do modelo lógico.
+- Manipular dados com comandos SQL (INSERT, SELECT, UPDATE, DELETE).
+- Aplicar regras de integridade referencial.
+- Utilizar versionamento e documentação profissional no GitHub.
+- Integrar conceitos de DER, normalização e DML.
+
+---
+
+## 📂 Estrutura dos Arquivos
+
+| Arquivo | Descrição |
+|--------|-----------|
+| **01_create_tables.sql** | Criação das tabelas com PK, FK, índices e constraints. |
+| **02_insert_data.sql** | Povoa todas as tabelas com dados coerentes e validados. |
+| **03_select_queries.sql** | Consultas SQL (SELECT, WHERE, ORDER BY, JOIN...). |
+| **04_update_delete.sql** | Comandos UPDATE e DELETE com condições. |
+
+---
+
+## 🚀 Como Executar
+1. Abra o MySQL Workbench ou PostgreSQL.
+2. Crie um banco de dados:
+   ```sql
+   CREATE DATABASE loja_pedidos;
+   USE loja_pedidos;
+
+
+
+
+-- 1) Listar todos os clientes ordenados por nome
+SELECT * FROM CLIENTE ORDER BY nome ASC;
+
+-- 2) Listar produtos com estoque abaixo de 15 unidades
+SELECT * FROM PRODUTO WHERE estoque < 15;
+
+-- 3) Listar pedidos com dados do cliente
+SELECT p.id_pedido, p.data, c.nome, p.status
+FROM PEDIDO p
+JOIN CLIENTE c ON p.id_cliente = c.id_cliente;
+
+-- 4) Mostrar itens de pedidos com nome do produto
+SELECT i.id_pedido, pr.nome AS produto, i.quantidade, i.preco_unitario
+FROM ITEMPEDIDO i
+JOIN PRODUTO pr ON i.id_produto = pr.id_produto;
+
+-- 5) Totalizar o valor de cada pedido
+SELECT 
+    p.id_pedido,
+    SUM(i.quantidade * i.preco_unitario) AS total_calculado
+FROM PEDIDO p
+JOIN ITEMPEDIDO i ON p.id_pedido = i.id_pedido
+GROUP BY p.id_pedido
+ORDER BY total_calculado DESC;
+
+
+
+-- UPDATE 1: Atualizar status do pedido
+UPDATE PEDIDO SET status = 'FINALIZADO' WHERE id_pedido = 1001;
+
+-- UPDATE 2: Corrigir estoque de um produto
+UPDATE PRODUTO SET estoque = estoque - 1 WHERE id_produto = 104;
+
+-- UPDATE 3: Alterar telefone de um cliente
+UPDATE CLIENTE SET telefone = '1199001122' WHERE id_cliente = 3;
+
+
+-- DELETE 1: Remover item de pedido específico
+DELETE FROM ITEMPEDIDO
+WHERE id_pedido = 1003 AND id_produto = 102;
+
+-- DELETE 2: Remover um produto sem impacto (sem pedido relacionado)
+DELETE FROM PRODUTO WHERE id_produto = 104;
+
+-- DELETE 3: Deletar pedido (cascata remove itens)
+DELETE FROM PEDIDO WHERE id_pedido = 1002;
